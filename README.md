@@ -25,3 +25,9 @@ Projeyi Visual Studio ile açıp F5 tuşuna basarak çalıştırabilirsiniz.
 ## Ekran Görüntüleri
 ![Başlangıç Durumu](screenshots/ekran1.png)
 ![Konuşma Tanıma Testi](screenshots/ekran2.png)
+
+## Öğrenci Bilgileri
+
+- **Ad Soyad:** Cihan Akalın
+- **Öğrenci Numarası:** 250541107
+- **Ders:** YMH219 Nesne Tabanlı Programlama
